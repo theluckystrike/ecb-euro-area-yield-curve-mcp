@@ -1,0 +1,55 @@
+{
+  "name": "ecb-euro-area-yield-curve-mcp",
+  "version": "1.0.0",
+  "description": "Live European Central Bank (ECB) Euro Area AAA government bond yield curve, maturity rates, 10Y-2Y spread, and historical series over MCP.",
+  "type": "module",
+  "license": "MIT",
+  "author": "theluckystrike",
+  "mcpName": "io.github.theluckystrike/ecb-euro-area-yield-curve-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/ecb-euro-area-yield-curve-mcp"
+  },
+  "homepage": "https://www.mcpstamp.com/free-servers/ecb-euro-area-yield-curve-mcp/",
+  "bin": {
+    "ecb-euro-area-yield-curve-mcp": "dist/stdio.js"
+  },
+  "main": "dist/stdio.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && vitest run",
+    "start": "node dist/stdio.js",
+    "deploy": "wrangler deploy --config wrangler.toml",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.2.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "ecb",
+    "yield-curve",
+    "euro-area",
+    "fixed-income",
+    "bonds",
+    "interest-rates",
+    "macroeconomics",
+    "cloudflare-workers"
+  ]
+}
